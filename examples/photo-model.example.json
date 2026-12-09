@@ -1,0 +1,8 @@
+{
+  "runtime": "runtime/sd-cli",
+  "diffusion_model": "models/flux-2-klein-4b-Q4_0.gguf",
+  "text_encoder": "models/Qwen3-4B-Q2_K.gguf",
+  "vae": "models/full_encoder_small_decoder.safetensors",
+  "steps": 4,
+  "runtime_args": ["--backend", "vulkan0", "--mmap", "-v"]
+}

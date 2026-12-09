@@ -1,0 +1,4 @@
+.local/
+__pycache__/
+*.blend1
+photowalk_sessions/
